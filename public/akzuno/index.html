@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#090909">
 <meta name="description" content="AK ZUNO — gaming top-ups, gaming subscriptions, streaming, software and AI digital products.">
 <meta property="og:title" content="AK ZUNO — Beyond Digital">
@@ -14,6 +15,29 @@
 @media(max-width:1100px){.categories{grid-template-columns:repeat(3,1fr)}.product-grid{grid-template-columns:repeat(2,1fr)}.hero{padding:48px 5%;}.orb{width:250px}.float-card.two{right:-8%}}
 @media(max-width:760px){.sidebar{transform:translateX(-100%);transition:transform .25s ease;box-shadow:var(--shadow)}.sidebar.open{transform:translateX(0)}.mobile-overlay.show{display:block;position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:25}.main{margin-left:0}.topbar{height:66px;padding:0 18px}.menu-button{display:block}.top-actions{gap:7px}.search input{width:38vw;max-width:190px}.top-link{display:none}.container{padding:0 18px}.hero{grid-template-columns:1fr;margin:18px 0 52px;padding:34px 25px 20px;min-height:auto}.hero-art{min-height:245px}.orb{width:205px}.orb-core{width:90px;height:90px;font-size:34px}.float-card{min-width:126px;padding:9px 11px}.float-card.one{left:-2%;top:9%}.float-card.two{right:-4%;top:35%}.float-card.three{left:0;bottom:3%}.section{margin-bottom:54px}.section-head{align-items:start;flex-direction:column}.categories{grid-template-columns:repeat(2,1fr);gap:10px}.category{min-height:150px;padding:16px}.product-grid{grid-template-columns:1fr 1fr;gap:10px}.product-card{padding:14px;min-height:230px}.product-card h3{font-size:13px}.product-card p{font-size:10px}.promo{grid-template-columns:1fr;padding:24px}.promo-points{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.order-panel{grid-template-columns:1fr}.order-intro,.order-form{padding:23px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.faq-grid{grid-template-columns:1fr}.footer{padding:25px 18px;align-items:flex-start;flex-direction:column}}
 @media(max-width:390px){.search{display:none}.categories{grid-template-columns:1fr 1fr}.product-grid{grid-template-columns:1fr}.hero-buttons a{width:100%}}
+
+[hidden]{display:none!important}
+html{scroll-padding-top:94px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.sidebar{overflow-y:auto}
+.filters{display:flex;gap:8px;flex-wrap:wrap;border:0;margin:0;padding:0}
+.filters button{background:#171717;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:12px}
+.filters button[aria-pressed="true"]{background:var(--gold);color:#14100a;border-color:var(--gold)}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.cart-button{white-space:nowrap}
+.form-help,.form-status,.step p,.privacy-link{font-size:13px}
+.privacy-link,.footer a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.footer nav{display:flex;flex-wrap:wrap;gap:14px}
+#receiptURL{margin-top:3px}
+#receipt .field,.privacy p+p{margin-top:12px}
+.category{background:radial-gradient(ellipse at top right,#302316,transparent 64%),linear-gradient(150deg,#191713,#101010)}
+.controller{width:74%;height:48%;position:relative;background:linear-gradient(145deg,#d6b45a,#695122);border-radius:36% 36% 42% 42% / 60% 60% 44% 44%;transform:rotate(-14deg);box-shadow:0 6px 20px #0009}
+.controller i,.controller b{position:absolute;background:#241e13}
+.controller i{width:25%;height:13%;left:15%;top:35%;border-radius:3px}
+.controller i:after{content:"";position:absolute;background:inherit;width:31%;height:285%;left:35%;top:-92%;border-radius:3px}
+.controller b{width:8%;aspect-ratio:1;border-radius:50%;right:21%;top:22%;box-shadow:8px 7px #241e13,-8px 7px #241e13,0 14px #241e13}
+@media(max-width:760px){.sidebar:not(.open){visibility:hidden}.topbar{justify-content:initial;gap:10px}.topbar .eyebrow{display:none}.top-actions{flex:1;min-width:0}.search{display:block;flex:1}.search input{width:100%;max-width:none;font-size:16px;padding-left:30px}.search span{left:9px}.cart-button{padding:10px}.field input,.field select{font-size:16px}.form-grid{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
@@ -24,20 +48,21 @@
     <span class="brand-mark">AZ</span><span><span class="brand-name">AK ZUNO</span><span class="brand-tag">BEYOND DIGITAL.</span></span>
   </a>
   <div class="nav-label">MAIN MENU</div>
-  <nav class="nav">
+  <nav class="nav" aria-label="Main navigation">
     <a class="active" href="#home"><span class="nav-icon">⌂</span>Home</a>
     <a href="#categories"><span class="nav-icon">▦</span>Categories</a>
     <a href="#featured"><span class="nav-icon">✦</span>Featured</a>
     <a href="#how-it-works"><span class="nav-icon">↗</span>How it works</a>
     <a href="#order"><span class="nav-icon">▤</span>Order request</a>
+    <a href="#track"><span class="nav-icon">◇</span>Track request</a>
   </nav>
   <div class="nav-label">SHOP CATEGORIES</div>
-  <nav class="nav">
-    <a href="#gaming-topup"><span class="nav-icon">◈</span>Gaming top-up</a>
-    <a href="#gaming-subscription"><span class="nav-icon">◎</span>Gaming subscription</a>
-    <a href="#streaming"><span class="nav-icon">▷</span>Streaming</a>
-    <a href="#software-ai"><span class="nav-icon">⌘</span>Software & AI</a>
-    <a href="#other-digital"><span class="nav-icon">＋</span>Other digital</a>
+  <nav class="nav" aria-label="Shop categories">
+    <a href="#featured" data-filter="gaming-topup"><span class="nav-icon">◈</span>Gaming top-up</a>
+    <a href="#featured" data-filter="gaming-subscription"><span class="nav-icon">◎</span>Gaming subscription</a>
+    <a href="#featured" data-filter="streaming"><span class="nav-icon">▷</span>Streaming</a>
+    <a href="#featured" data-filter="software-ai"><span class="nav-icon">⌘</span>Software & AI</a>
+    <a href="#featured" data-filter="other-digital"><span class="nav-icon">＋</span>Other digital</a>
   </nav>
   <div class="sidebar-bottom">
     <strong>Need a product?</strong>
@@ -48,29 +73,28 @@
 <main class="main" id="home">
   <header class="topbar">
     <div class="top-left">
-      <button class="menu-button" id="menuButton" aria-label="Open menu">☰</button>
+      <button class="menu-button" id="menuButton" aria-label="Open menu" aria-controls="sidebar" aria-expanded="false">☰</button>
       <span class="eyebrow">DIGITAL PRODUCTS STORE</span>
     </div>
     <div class="top-actions">
       <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products"></label>
-      <a class="top-link" href="#order">My request</a>
-      <button class="cart-button" id="cartButton">REQUEST LIST <span id="cartCount">0</span></button>
+      <a class="top-link" href="#order">Request</a>
+      <a class="cart-button" href="#track">Track request</a>
     </div>
   </header>
   <div class="container">
     <section class="hero">
       <div class="hero-copy">
-        <div class="kicker">YOUR DIGITAL DESTINATION</div>
-        <h1>Your digital world.<br><span>One destination.</span></h1>
+        <div class="kicker">GAMING · STREAMING · SOFTWARE · AI</div>
+        <h1>Your premium<br><span>digital store.</span></h1>
         <p>Explore gaming top-ups, gaming memberships, streaming subscriptions, software and AI tools — with clear information and order confirmation before payment.</p>
         <div class="hero-buttons">
           <a class="btn-primary" href="#categories">EXPLORE CATEGORIES <span>↗</span></a>
           <a class="btn-outline" href="#how-it-works">HOW IT WORKS</a>
         </div>
-        <div class="hero-note">PRODUCT AVAILABILITY · CLEAR PRICING · MANUAL ORDER CONFIRMATION</div>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <div class="orb"><div class="orb-core">AZ</div></div>
+        <div class="orb"><div class="orb-core"><span class="controller"><i></i><b></b></span></div></div>
         <div class="float-card one"><small>Gaming</small><b><em>✦</em>Top-ups & credits</b></div>
         <div class="float-card two"><small>Streaming</small><b><em>▷</em>Digital subscriptions</b></div>
         <div class="float-card three"><small>Productivity</small><b><em>⌘</em>Software & AI tools</b></div>
@@ -83,39 +107,54 @@
         <p>Choose a category to explore. Product availability, region, validity and final price are confirmed before an order is accepted.</p>
       </div>
       <div class="categories">
-        <a class="category" id="gaming-topup" href="#featured"><div class="category-icon">◈</div><h3>Gaming Top-up</h3><p>In-game currency and top-up requests for supported titles.</p><span class="arrow">↗</span></a>
-        <a class="category" id="gaming-subscription" href="#featured"><div class="category-icon">◎</div><h3>Gaming Subscription</h3><p>Memberships and subscription options for gaming platforms.</p><span class="arrow">↗</span></a>
-        <a class="category" id="streaming" href="#featured"><div class="category-icon">▷</div><h3>Streaming</h3><p>Streaming plans through authorized supply channels.</p><span class="arrow">↗</span></a>
-        <a class="category" id="software-ai" href="#featured"><div class="category-icon">⌘</div><h3>Software & AI</h3><p>Software licences and AI productivity subscriptions.</p><span class="arrow">↗</span></a>
-        <a class="category" id="other-digital" href="#featured"><div class="category-icon">✧</div><h3>Other Digital</h3><p>Additional digital products after source verification.</p><span class="arrow">↗</span></a>
+        <a class="category" data-filter="gaming-topup" href="#featured"><div class="category-icon">◈</div><h3>Gaming Top-up</h3><p>In-game currency and top-up requests for supported titles.</p><span class="arrow">↗</span></a>
+        <a class="category" data-filter="gaming-subscription" href="#featured"><div class="category-icon">◎</div><h3>Gaming Subscription</h3><p>Memberships and subscription options for gaming platforms.</p><span class="arrow">↗</span></a>
+        <a class="category" data-filter="streaming" href="#featured"><div class="category-icon">▷</div><h3>Streaming Subscription</h3><p>Streaming plans through authorized supply channels.</p><span class="arrow">↗</span></a>
+        <a class="category" data-filter="software-ai" href="#featured"><div class="category-icon">⌘</div><h3>Software &amp; AI Subscription</h3><p>Software licences and AI productivity subscriptions.</p><span class="arrow">↗</span></a>
+        <a class="category" data-filter="other-digital" href="#featured"><div class="category-icon">✧</div><h3>Other Digital Products</h3><p>Additional digital products after source verification.</p><span class="arrow">↗</span></a>
       </div>
     </section>
 
-    <section class="section" id="featured">
+    <section class="section" id="featured" tabindex="-1">
       <div class="section-head">
-        <div><div class="section-kicker">POPULAR REQUESTS</div><h2>Explore digital essentials.</h2></div>
-        <p>These are request categories, not live-stock or fixed-price promises. Ask us to confirm the exact plan and availability.</p>
+        <div><div class="section-kicker">CATALOGUE</div><h2>Explore digital essentials.</h2></div>
+        <p>Browse product types. Specific products and prices appear after availability and supply are verified.</p>
       </div>
+      <fieldset class="filters">
+        <legend class="visually-hidden">Filter catalogue</legend>
+        <button type="button" data-filter="" aria-pressed="true">All</button>
+        <button type="button" data-filter="gaming-topup" aria-pressed="false">Gaming Top-up</button>
+        <button type="button" data-filter="gaming-subscription" aria-pressed="false">Gaming Subscription</button>
+        <button type="button" data-filter="streaming" aria-pressed="false">Streaming</button>
+        <button type="button" data-filter="software-ai" aria-pressed="false">Software &amp; AI</button>
+        <button type="button" data-filter="other-digital" aria-pressed="false">Other Digital</button>
+      </fieldset>
+      <p id="catalogueStatus" class="form-help" aria-live="polite"></p>
       <div class="product-grid" id="productGrid">
-        <article class="product-card" data-search="pubg mobile uc game currency top up gaming">
-          <div class="product-top"><div class="product-symbol">◈</div><span class="tag">Gaming</span></div>
+        <article class="product-card" data-group="gaming-topup" data-search="game currency topup top-up top up credits">
+            <div class="product-top"><div class="product-symbol">◈</div><span class="tag">Gaming</span></div>
           <h3>Game Currency</h3><p>Top-up options for supported games, subject to player ID, server and region requirements.</p>
-          <div class="product-bottom"><span class="price-note">Price on request</span><button class="add-btn" data-add="Game Currency" data-category="Gaming Top-up">ADD TO REQUEST +</button></div>
+          <div class="product-bottom"><span class="price-note">Availability unverified</span><button class="add-btn" data-request>Request options</button></div>
         </article>
-        <article class="product-card" data-search="gaming subscription membership pass">
-          <div class="product-top"><div class="product-symbol">◎</div><span class="tag">Membership</span></div>
+        <article class="product-card" data-group="gaming-subscription" data-search="gaming subscription membership pass">
+            <div class="product-top"><div class="product-symbol">◎</div><span class="tag">Membership</span></div>
           <h3>Gaming Membership</h3><p>Subscription and membership options for supported gaming platforms.</p>
-          <div class="product-bottom"><span class="price-note">Price on request</span><button class="add-btn" data-add="Gaming Membership" data-category="Gaming Subscription">ADD TO REQUEST +</button></div>
+          <div class="product-bottom"><span class="price-note">Availability unverified</span><button class="add-btn" data-request>Request options</button></div>
         </article>
-        <article class="product-card" data-search="netflix spotify youtube premium streaming">
-          <div class="product-top"><div class="product-symbol">▷</div><span class="tag">Streaming</span></div>
-          <h3>Streaming Plans</h3><p>Netflix, Spotify and YouTube Premium options only through authorized supply routes.</p>
-          <div class="product-bottom"><span class="price-note">Price on request</span><button class="add-btn" data-add="Streaming Plan" data-category="Streaming Subscription">ADD TO REQUEST +</button></div>
+        <article class="product-card" data-group="streaming" data-search="netflix spotify youtube premium streaming">
+            <div class="product-top"><div class="product-symbol">▷</div><span class="tag">Streaming</span></div>
+          <h3>Streaming Plans</h3><p>Netflix, Spotify and YouTube Premium require authorized supply. Options are pending verification.</p>
+          <div class="product-bottom"><span class="price-note">Availability unverified</span><button class="add-btn" data-request>Request options</button></div>
         </article>
-        <article class="product-card" data-search="chatgpt ai software productivity licence">
-          <div class="product-top"><div class="product-symbol">⌘</div><span class="tag">Software & AI</span></div>
-          <h3>AI & Software Plans</h3><p>AI tools, productivity services and software licences from legitimate sources.</p>
-          <div class="product-bottom"><span class="price-note">Price on request</span><button class="add-btn" data-add="AI / Software Plan" data-category="Software & AI Subscription">ADD TO REQUEST +</button></div>
+        <article class="product-card" data-group="software-ai" data-search="chatgpt ai software productivity license licence">
+            <div class="product-top"><div class="product-symbol">⌘</div><span class="tag">Software & AI</span></div>
+          <h3>AI & Software Plans</h3><p>AI tools, productivity services and software licences subject to supply verification.</p>
+          <div class="product-bottom"><span class="price-note">Availability unverified</span><button class="add-btn" data-request>Request options</button></div>
+        </article>
+        <article class="product-card" data-group="other-digital" data-search="digital products downloads templates">
+          <div class="product-top"><div class="product-symbol">✧</div><span class="tag">Digital</span></div>
+          <h3>Other Digital Products</h3><p>Request information about a digital product and its licence or delivery requirements.</p>
+          <div class="product-bottom"><span class="price-note">Availability unverified</span><button class="add-btn" type="button" data-request>Request options</button></div>
         </article>
       </div>
     </section>
@@ -128,9 +167,9 @@
     </section>
 
     <section class="section" id="how-it-works">
-      <div class="section-head"><div><div class="section-kicker">A CLEAR PROCESS</div><h2>How it works.</h2></div><p>No automatic checkout in this free-launch version. Every request is reviewed before confirmation.</p></div>
+      <div class="section-head"><div><div class="section-kicker">A CLEAR PROCESS</div><h2>How it works.</h2></div><p>Each request is reviewed before the store sends an offer.</p></div>
       <div class="steps">
-        <div class="step"><div class="step-num">01 / CHOOSE</div><h3>Select a product</h3><p>Browse the categories and add the digital product or plan you want to request.</p></div>
+        <div class="step"><div class="step-num">01 / CHOOSE</div><h3>Select a product</h3><p>Choose a category and tell us the exact product or plan you need.</p></div>
         <div class="step"><div class="step-num">02 / CONFIRM</div><h3>Review the offer</h3><p>We confirm availability, region, validity, final price and payment instructions before you pay.</p></div>
         <div class="step"><div class="step-num">03 / RECEIVE</div><h3>Complete delivery</h3><p>After payment verification, the order is processed under the agreed delivery terms.</p></div>
       </div>
@@ -140,31 +179,52 @@
       <div class="section-head"><div><div class="section-kicker">ORDER REQUEST</div><h2>Tell us what you need.</h2></div><p>Submitting this request does not confirm an order and does not collect payment.</p></div>
       <div class="order-panel">
         <div class="order-intro">
-          <div class="section-kicker">LET'S GET STARTED</div>
           <h2>Request a digital product.</h2>
-          <p>Share the product and basic details. Your request summary will be prepared so you can send it to the official AK ZUNO contact channel once it is connected.</p>
-          <div class="safety"><strong>Security reminder</strong><br>Never share passwords, OTPs, account recovery codes, payment PINs or card details. For game top-ups, provide only the required Player ID and server/region.</div>
+          <p id="intakeStatus" tabindex="-1" role="status">Checking order availability…</p>
+          <noscript><p>Enable JavaScript to submit or track an order request.</p></noscript>
+          <p class="safety"><strong>Keep your credentials private.</strong><br>Never enter passwords, OTPs, recovery codes, payment PINs, card details or Player IDs here.</p>
+          <a class="privacy-link" href="#privacy">Privacy notice</a>
         </div>
-        <form class="order-form" id="orderForm">
-          <div class="form-grid">
-            <div class="field"><label for="customerName">Full name *</label><input id="customerName" name="name" required maxlength="80" placeholder="Your name"></div>
-            <div class="field"><label for="customerPhone">Mobile number *</label><input id="customerPhone" name="phone" required maxlength="25" placeholder="01XXXXXXXXX"></div>
-            <div class="field"><label for="customerCategory">Product category *</label><select id="customerCategory" name="category" required><option value="">Choose category</option><option>Gaming Top-up</option><option>Gaming Subscription</option><option>Streaming Subscription</option><option>Software & AI Subscription</option><option>Other Digital Products</option></select></div>
-            <div class="field"><label for="customerProduct">Product / plan *</label><input id="customerProduct" name="product" required maxlength="100" placeholder="Enter product or plan"></div>
-            <div class="field"><label for="customerDuration">Quantity / duration</label><input id="customerDuration" name="duration" maxlength="80" placeholder="Example: 1 month / 1000 UC"></div>
-            <div class="field"><label for="customerRegion">Region / server (if needed)</label><input id="customerRegion" name="region" maxlength="80" placeholder="Country, server or region"></div>
-            <div class="field full"><label for="customerNotes">Additional details</label><textarea id="customerNotes" name="notes" maxlength="500" placeholder="For game top-ups, include Player ID if required. Do not include passwords or OTPs."></textarea><span class="form-help">Keep your details limited to what is necessary to identify the requested product.</span></div>
+        <div class="order-form">
+          <form id="orderForm" hidden>
+            <div class="form-grid">
+              <div class="field"><label for="customerCategory">Product category *</label><select id="customerCategory" name="category" required><option value="">Choose a category</option></select></div>
+              <div class="field"><label for="customerProduct">Exact product or plan *</label><input id="customerProduct" name="product" required maxlength="100"></div>
+              <div class="field"><label for="customerPlan">Quantity or duration</label><input id="customerPlan" name="plan" maxlength="60"></div>
+              <div class="field"><label for="customerRegion">Region or server</label><input id="customerRegion" name="region" maxlength="60"></div>
+              <div class="field full"><label for="customerEmail">Reply email *</label><input id="customerEmail" name="email" type="email" autocomplete="email" required maxlength="254"></div>
+            </div>
+            <div class="form-actions"><button class="btn-primary" type="submit">Send request</button></div>
+          </form>
+          <p class="form-status" id="formStatus" role="status"></p>
+          <div id="receipt" hidden>
+            <p id="receiptId"></p>
+            <a class="privacy-link" id="receiptLink" href="#track">Open private tracking</a>
+            <div class="field"><label for="receiptURL">Save this private tracking link</label><input id="receiptURL" readonly></div>
           </div>
-          <div class="form-actions"><button class="btn-primary" type="submit">PREPARE REQUEST ↗</button><button class="btn-outline" type="reset" id="resetForm">CLEAR</button></div>
-          <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
-          <pre class="request-preview" id="requestPreview"></pre>
-          <button class="add-btn" type="button" id="copyRequest" style="display:none;margin-top:10px">COPY REQUEST DETAILS</button>
-          <p class="form-help" style="margin-top:14px">Official WhatsApp / email order routing is not connected yet. Do not send payment until AK ZUNO confirms the order through its official contact channel.</p>
-        </form>
+        </div>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section" id="track">
+      <div class="section-head"><h2>Track your request.</h2></div>
+      <div class="step">
+        <p>Open the private tracking link from your request receipt to see the latest status.</p>
+        <div class="form-actions"><button id="trackButton" class="btn-outline" type="button" hidden>Refresh status</button></div>
+        <div id="trackingStatus" class="form-status" role="status"></div>
+      </div>
+    </section>
+
+    <section class="section" id="privacy">
+      <div class="section-head"><h2>Privacy and security.</h2></div>
+      <div class="step privacy">
+        <p>When requests are open, AK ZUNO uses your reply email and product details to review your request, communicate an offer and arrange delivery. Cloudflare stores this information for the store team. Active request records and tracking expire after 90 days. Cloudflare uses connection information to limit abuse.</p>
+        <p>Keep your private tracking link for your own use. The tracking page shows only the request status and its last update. To request access or deletion of your details, use the store contact displayed when requests are open.</p>
+        <a id="privacyContact" class="privacy-link" hidden></a>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
       <div class="section-head"><div><div class="section-kicker">GOOD TO KNOW</div><h2>Frequently asked questions.</h2></div></div>
       <div class="faq-grid">
         <div class="faq-item"><h3>Are the listed products always available?</h3><p>No. Availability, region and validity are checked for each request before an offer is confirmed.</p></div>
@@ -176,79 +236,11 @@
   </div>
   <footer class="footer">
     <div><div class="footer-brand">AK ZUNO · BEYOND DIGITAL.</div><div style="margin-top:6px">Digital essentials, clearly requested and confirmed.</div></div>
+    <nav aria-label="Footer navigation"><a href="#categories">Categories</a><a href="#track">Track request</a><a href="#faq">Help</a><a href="#privacy">Privacy</a></nav>
     <div>© <span id="year"></span> AK ZUNO. All rights reserved.<br><span style="color:#625d53">Independent store concept. Third-party names identify products only and do not imply affiliation.</span></div>
   </footer>
 </main>
 </div>
-<script>
-(function(){
-  const sidebar=document.getElementById('sidebar');
-  const overlay=document.getElementById('overlay');
-  const menuButton=document.getElementById('menuButton');
-  const cartCount=document.getElementById('cartCount');
-  const selectedItems=[];
-  const form=document.getElementById('orderForm');
-  const productInput=document.getElementById('customerProduct');
-  const categoryInput=document.getElementById('customerCategory');
-  const status=document.getElementById('formStatus');
-  const preview=document.getElementById('requestPreview');
-  const copyButton=document.getElementById('copyRequest');
-  let latestMessage='';
-  document.getElementById('year').textContent=new Date().getFullYear();
-  function closeMenu(){sidebar.classList.remove('open');overlay.classList.remove('show');}
-  menuButton.addEventListener('click',function(){sidebar.classList.toggle('open');overlay.classList.toggle('show');});
-  overlay.addEventListener('click',closeMenu);
-  sidebar.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeMenu);});
-  document.getElementById('cartButton').addEventListener('click',function(){document.getElementById('order').scrollIntoView({behavior:'smooth'});});
-  document.querySelectorAll('[data-add]').forEach(function(button){
-    button.addEventListener('click',function(){
-      const item=button.getAttribute('data-add');
-      const category=button.getAttribute('data-category');
-      if(!selectedItems.includes(item)){selectedItems.push(item);}
-      cartCount.textContent=String(selectedItems.length);
-      productInput.value=selectedItems.join(', ');
-      categoryInput.value=category;
-      status.textContent=item+' added to your request.';
-      document.getElementById('order').scrollIntoView({behavior:'smooth'});
-    });
-  });
-  document.getElementById('searchInput').addEventListener('input',function(e){
-    const q=e.target.value.trim().toLowerCase();
-    document.querySelectorAll('.product-card').forEach(function(card){
-      card.style.display=card.getAttribute('data-search').includes(q)||card.textContent.toLowerCase().includes(q)?'flex':'none';
-    });
-    if(q){document.getElementById('featured').scrollIntoView({behavior:'smooth',block:'start'});}
-  });
-  form.addEventListener('submit',function(e){
-    e.preventDefault();
-    const data=new FormData(form);
-    latestMessage=[
-      'AK ZUNO — DIGITAL PRODUCT REQUEST',
-      'Name: '+data.get('name'),
-      'Mobile: '+data.get('phone'),
-      'Category: '+data.get('category'),
-      'Product / Plan: '+data.get('product'),
-      'Quantity / Duration: '+(data.get('duration')||'Not specified'),
-      'Region / Server: '+(data.get('region')||'Not specified'),
-      'Additional details: '+(data.get('notes')||'None'),
-      '',
-      'Please confirm availability, final price and delivery terms before payment.'
-    ].join('\n');
-    preview.textContent=latestMessage;
-    preview.style.display='block';
-    copyButton.style.display='inline-flex';
-    status.textContent='Request summary prepared. Copy the details and send them through the official AK ZUNO contact channel.';
-    copyButton.focus();
-  });
-  copyButton.addEventListener('click',async function(){
-    if(!latestMessage)return;
-    try{await navigator.clipboard.writeText(latestMessage);status.textContent='Request details copied.';}
-    catch(err){const temp=document.createElement('textarea');temp.value=latestMessage;document.body.appendChild(temp);temp.select();document.execCommand('copy');temp.remove();status.textContent='Request details copied.';}
-  });
-  form.addEventListener('reset',function(){
-    setTimeout(function(){preview.style.display='none';copyButton.style.display='none';status.textContent='';latestMessage='';selectedItems.length=0;cartCount.textContent='0';},0);
-  });
-})();
-</script>
+<script type="module" src="./store.js"></script>
 </body>
 </html>
